@@ -1,0 +1,14 @@
+modifyLineBreaks:
+  textWrapOptions:
+    columns: 80
+    multipleSpacesToSingle: 1
+    removeBlockLineBreaks: 1
+    when: after
+    comments:
+      wrap: 0
+    blocksFollow:
+      other: '\\begin\{(?:quote|quotation|textit|centering)\}|\\textgreek(?:\h|\[)|\\\]'
+noAdditionalIndent:
+  document: 0
+indentRules:
+  document: "\t"
