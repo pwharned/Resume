@@ -1,0 +1,111 @@
+
+Its dusk at Hisarlik in northern Turkey, walking over the rather unimpressive site of Schliemann's excavation of Troy.
+The adhan is echoing from a small 
+mosque just over a distant hill. I have a copy of Clyde Pharr's Homeric Greek rendered nearly illegible by the notes of the previous owner 
+and the works of Homer printed on bible-thin sheets I was in constante terror of tearing. 
+This moment representing the zenith of my child obsession with the Greek language and the works of classical literature, colliding with the 
+complete foreigness of the Islamic country it had lead me to crystallized a fascination
+that has shaped my academic and professional trajectory ever since:
+the deep historical, linguistic, and intellectual entanglement between
+the Greco-Roman world and the Islamic Middle East. I am applying to
+the Ph.D. Program in Classics at the CUNY Graduate Center to unite my
+training in classical philology, Arabic intellectual history, and
+quantitative data science to investigate the manuscript transmission
+of Greek philosophical texts into Arabic.
+
+My foundational training in classical languages is rooted directly in
+CUNY’s academic ecosystem. After completing the CUNY Latin/Greek
+Institute’s intensive summer program, I earned my B.A. in Classics
+from Hunter College with minors in Arabic and German, alongside
+undergraduate coursework in French—equipping me with both the primary
+classical languages and the modern European research languages
+required for doctoral scholarship. To deepen my command of Arabic, I
+studied in Jordan as a Critical Language Scholar and subsequently
+earned a dual master’s degree in Middle Eastern Studies and Public
+Affairs at the University of Texas at Austin. Alongside my formal
+degrees, I have remained continuously engaged with both classical and
+Arabic textual traditions, auditing graduate-level Greek seminars and
+studying classical Arabic recitation (tajwid) at my local mosque, a
+practice that has sharpened my attentiveness to oral precision,
+phonetic structure, and scribal transmission.
+
+During my master’s studies at UT Austin, my engagement with Islamic
+intellectual history—particularly the classical treatises of Ibn
+Taymiyyah and the modern scholarship of George Makdisi—profoundly
+shaped how I approach the reception of Greek thought. Reading Ibn
+Taymiyyah’s rigorous critiques of Greek logic and metaphysics
+alongside Makdisi’s foundational studies on the institutional
+transmission of learning between classical Islam and the West
+illuminated how deeply Aristotelian and Neoplatonic categories had
+penetrated Islamic scholarship, and how central textual preservation
+and translation were to the intellectual history of both
+civilizations. At the same time, my own conversion to Islam gave me profound
+appreciation for the philosophical and ethical resonances
+uniting the two traditions—from the moral urgency of Socrates’ trial
+and Plutarch’s reflections on virtue to the metaphysical syntheses of
+Late Antique Neoplatonism and Islamic theology. Rather than viewing
+Greek philosophy and Islamic thought as isolated canons, I became
+increasingly interested in the concrete material mechanisms—the
+translators, manuscripts, and scribal networks—through which Greek
+ideas entered, transformed, and returned from Arabic scholarship.
+
+
+Following my master’s degree, I built a career in quantitative
+research and machine learning, working first as a data analyst for the
+Arab Barometer project at Princeton University and subsequently as a
+data scientist at IBM. While my industry work focused on modern
+empirical datasets, my long-term scholarly objective is to bring
+computational rigor to classical philology and textual criticism.
+Traditional stemmatology and bilingual collation remain bottlenecked
+by the sheer scale of surviving witnesses and the labor-intensive
+nature of manual comparison. By combining statistical modeling,
+natural language processing, and Handwritten Text Recognition (HTR)
+with traditional philological close reading, scholars can
+systematically detect scribal anomalies, diagnose paleographical
+misreadings, and map textual transmission across linguistic boundaries
+at scale.
+At the CUNY Graduate Center, I hope to develop a dissertation project
+centered on the quantitative analysis and bilingual alignment of
+Aristotelian manuscripts in Greek and Arabic. Aristotle offers an
+ideal focal point both philologically and intellectually: his corpus
+sits at the very heart of the ninth- and tenth-century Graeco-Arabic
+translation movement—most notably through the circle of Hunayn ibn
+Ishaq and Ishaq ibn Hunayn—and served as the primary battleground for
+later philosophical syntheses and critiques in the Islamic world.
+Because ninth-century Arabic translations were frequently produced
+from Greek uncial exemplars centuries older than our earliest
+surviving Byzantine minuscules, the Arabic tradition often preserves
+readings lost in the Greek. Using multilingual embeddings, statistical
+divergence scoring, and automated collation, I aim to identify
+high-divergence passages where the Arabic points to hidden lacunae or
+early scribal errors in the Greek witnesses, while also developing
+quantitative methods to triage unedited Arabic manuscripts of
+Aristotelian works for future critical editions. Ultimately,
+establishing cleaner, better-mapped textual histories can ground
+broader conversations about how specific translational choices shaped
+the philosophical tensions and syntheses between Classical Greek
+philosophy and Islamic thought.
+The CUNY Graduate Center is uniquely suited to support this
+interdisciplinary research. Having experienced the rigor of CUNY
+Classics firsthand through the Latin/Greek Institute and Hunter
+College, I am eager to return to a department that pairs
+uncompromising philological training with a pioneering legacy in
+quantitative text analysis, from Dee Clayman’s foundational work in
+computational stylistics to current faculty initiatives in digital
+scholarship. In particular, Professor Elizabeth Macaulay’s joint
+appointments across Classics, Middle Eastern Studies, and Digital
+Humanities offer an ideal institutional bridge for a project spanning
+classical and Islamic textual traditions, alongside the textual and
+book-history scholarship of Professor David Petrain and the Graduate
+Center’s broader consortium in Digital Humanities and Middle Eastern
+Studies.
+Ultimately, a Ph.D. in Classics from the CUNY Graduate Center will
+prepare me for a career advancing computational philology and
+Graeco-Arabic textual scholarship—whether as a university faculty
+member teaching classical languages and digital humanities, or as a
+senior researcher leading large-scale manuscript digitization and
+textual analysis initiatives at academic research centers, libraries,
+or museums. With my training in Greek, Latin, Arabic, Islamic
+intellectual history, and applied data science, I am prepared to
+contribute immediately to the Graduate Center’s scholarly community.
+

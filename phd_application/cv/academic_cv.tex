@@ -1,0 +1,200 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.68in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.35em,itemsep=1pt,topsep=2pt,parsep=0pt}
+
+\definecolor{heading}{HTML}{24364B}
+
+\newcommand{\cvsection}[1]{%
+  \vspace{0.6em}%
+  {\large\bfseries\color{heading} #1}\par
+  \vspace{0.15em}\hrule\vspace{0.35em}%
+}
+
+\newcommand{\cventry}[4]{%
+  \begin{tabularx}{\textwidth}{@{}Xr@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4}
+  \end{tabularx}\vspace{0.15em}%
+}
+
+\newcommand{\publication}[1]{\item #1}
+
+\begin{document}
+
+% ============================ Header ============================
+\begin{center}
+  {\LARGE\bfseries Patrick Harned}\\[0.35em]
+  New York, NY \enspace$\vert$\enspace
+  \href{mailto:pwharned@gmail.com}{pwharned@gmail.com} \enspace$\vert$\enspace
+  \href{https://pwharned.github.io/Resume/}{pwharned.github.io/Resume/}
+\end{center}
+
+\cvsection{Research Interests}
+Graeco-Arabic textual transmission; classical philology; Islamic intellectual
+history; manuscript studies and textual criticism; computational philology and
+natural language processing for historical languages.
+
+\cvsection{Education}
+\cventry{The University of Texas at Austin}{Austin, TX}
+  {M.A., Middle Eastern Studies; M.P.Aff., Public Affairs}{2019}
+\begin{itemize}
+  \item Thesis: ``Democratic Confederalism: A Radical Model for Political
+        Emancipation in Northern Syria.''\\
+        \href{https://doi.org/10.26153/tsw/5633}{doi:10.26153/tsw/5633}.
+  \item Advisor: Zoltan Barany; relevant study included Arabic intellectual
+        history, quantitative analysis, and public-policy research methods.
+  \item Certificate in Turkish.
+\end{itemize}
+
+\cventry{Hunter College, City University of New York}{New York, NY}
+  {B.A. in Classics; Minors in Arabic and German}{2015}
+\begin{itemize}
+  \item Completed the Basic Programs in Greek and Latin in consecutive summers
+        at the \href{https://www.gc.cuny.edu/latin-greek-institute}{Latin/Greek
+        Institute of the City University of New York}; each ten-week,
+        total-immersion program covers four to six semesters of language study.
+  \item Additional undergraduate study in French; attained C1 proficiency in
+        German while at Hunter College.
+\end{itemize}
+
+\cvsection{Research Contributions}
+\begin{itemize}
+  \publication{Arabic-language research assistance for Alan J. Kuperman,
+    ``Hostile Takeover,'' \textit{The National Interest}, no. 163
+    (September/October 2019): 51--58.
+    \href{https://www.jstor.org/stable/27118122}{JSTOR 27118122}.}
+  \publication{Developer, \href{https://github.com/pwharned/hifth}{Hifth
+    digital philology and language-learning toolkit}. Built reproducible Greek
+    and Latin corpus workflows that match vocabulary to attested passages,
+    parse morphological annotations and TEI/XML editions, align translations
+    and canonical citations, and preserve provenance across Perseus, PROIEL,
+    GLAUx, and Tesserae resources.}
+  \publication{Developed an Arabic text--audio alignment workflow for the same
+    project, combining Unicode-aware normalization, forced alignment, fuzzy
+    matching, and automated validation of word-level Uthmani Quran data.}
+\end{itemize}
+
+\cvsection{Research Experience}
+\cventry{Arab Barometer, Princeton University}{Princeton, NJ}
+  {Research Data Specialist}{June--November 2019}
+\begin{itemize}
+  \item Developed reproducible data-validation and ETL workflows in Python and
+        R for cross-national survey research.
+  \item Applied regression, clustering, hypothesis testing, and anomaly
+        detection to support analysis and publication-quality research data.
+  \item Contributed data validation, statistical analysis, and research support
+        to the 2018--2019 BBC News Arabic--Arab Barometer survey of more than
+        25,000 respondents across 11 countries and territories; the findings
+        informed publications on religion, migration, gender, political trust,
+        and public attitudes across the Middle East and North Africa.
+        \href{https://www.arabbarometer.org/author/pharnedprinceton-edu/}{Selected research dissemination}.
+\end{itemize}
+
+\cventry{MIRRA (Methods for Irrigation and Agriculture)}{Amman, Jordan}
+  {Economic Research Intern; Crook Fellow}{Summer 2018}
+\begin{itemize}
+  \item Applied quantitative methods to study irrigation practices and
+        agricultural water use in Jordan.
+\end{itemize}
+
+\cventry{Higashi Hiroshima University / The University of Texas at Austin}
+  {Austin, TX}
+  {Graduate Research Collaborator}{2017--2019}
+\begin{itemize}
+  \item Collaborated on research using historical land-use data, econometric
+        methods, and spatial optimization to inform rural land-use policy.
+  \item Contributed quantitative analysis and policy recommendations to the
+        resulting research report.
+\end{itemize}
+
+\cvsection{Presentations and Conferences}
+\begin{itemize}
+  \item ``Homosexuality in Lebanese Literature.'' Paper presented at the Middle
+        East Studies Association Annual Meeting, San Antonio, TX, November 2018.
+        \href{https://liberalarts.utexas.edu/mes/news/cdmes-graduate-students-at-mesa-2018}{Program listing}.
+  \item ``Assyrians in Iraq: Competing Visions of Identity.'' Paper presented
+        at the Middle East Studies Association Annual Meeting, Washington, DC,
+        November 2017.
+        \href{https://mesana.org/pdf/17-preliminary-program-10-12-17.pdf}{Conference program}.
+\end{itemize}
+
+\cvsection{Awards, Fellowships, and Grants}
+\begin{itemize}
+  \item Critical Language Scholarship, U.S. Department of State --- intensive
+        Arabic study, Jordan Language Academy, Madaba, Jordan, 2015.
+  \item William and Margaret C. Crook Fellowship, LBJ School of Public Affairs
+        --- funded research internship at MIRRA, Amman, Jordan, 2018.
+  \item Arabic Study Scholarship --- intensive Modern Standard Arabic program,
+        Qasid Institute, Amman, Jordan, Winter 2012.
+\end{itemize}
+
+\cvsection{Language and Philological Training}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Ancient Greek & Advanced research reading proficiency; intensive training at
+                the CUNY Latin/Greek Institute; authors read include Homer,
+                Antiphon, Plato, Aristotle, and Plutarch \\
+Latin & Advanced research reading proficiency; intensive training at the CUNY
+        Latin/Greek Institute; authors read include Livy, Tacitus, Caesar, and
+        Cicero \\
+Arabic & Professional proficiency; classical Arabic and tajwid study \\
+Turkish & Intermediate proficiency; graduate certificate \\
+German & C1 proficiency \\
+French & Advanced research reading proficiency \\
+Japanese & JLPT N2 \\
+English & Native \\
+\end{tabularx}
+
+\cvsection{Teaching and Mentoring}
+\cventry{The University of Texas at Austin}{Austin, TX}
+  {Assistant Arabic Teacher}{2018--2019}
+\begin{itemize}
+  \item Assisted with beginning- and intermediate-level Arabic language
+        instruction.
+\end{itemize}
+
+\cvsection{Selected Professional Experience}
+\cventry{IBM}{Austin, TX}
+  {Data Scientist}{2019--Present}
+\begin{itemize}
+  \item Design and evaluate large-scale natural-language processing, semantic
+        search, and machine-learning systems, translating open-ended questions
+        into testable computational workflows and quantitative criteria.
+  \item Apply embedding-based retrieval, anomaly detection, controlled
+        experiments, and statistical monitoring to large, heterogeneous
+        datasets and textual collections.
+  \item Build reproducible infrastructure for data processing and model
+        evaluation, with automated quality checks and documented research
+        workflows.
+\end{itemize}
+
+\cvsection{Technical Skills}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+Methods & Natural language processing, text embeddings, statistical
+          modeling, semantic search, model evaluation, data
+          visualization, reproducible research \\
+Languages & Python, R, SQL, Scala, Java, C/C++ \\
+Platforms & PyTorch, Spark, PostgreSQL, Elasticsearch, Git, Docker, Kubernetes \\
+Digital humanities & TEI/XML, CTS URNs, Perseus/Scaife, Universal Dependencies
+                     treebanks, PROIEL, GLAUx, Tesserae, LatinCy, corpus and
+                     translation alignment \\
+\end{tabularx}
+
+% References are usually omitted unless the program requests them. If needed:
+% \cvsection{References}
+% \textbf{Professor Name}, Title, Department, University \\
+% \href{mailto:email@example.edu}{email@example.edu}
+
+\end{document}

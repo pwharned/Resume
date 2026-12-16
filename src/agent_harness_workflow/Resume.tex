@@ -1,0 +1,216 @@
+\documentclass[a4paper]{Resume}
+\usepackage[x11names]{xcolor}
+\color{black}
+\begin{document}
+% ── Document-level settings ───────────────────────────────────────────────────
+\setPageColour{white}
+\setHeaderAlignment{left}
+\setHeadingColours{SlateGray3}
+\setContactLocation{opposite}
+\setSectionAlignment{left}
+% ── Personal details ──────────────────────────────────────────────────────────
+\setYourName{Patrick Harned}
+\setYourJobTitle{Senior AI Engineer \& Technical Lead}
+\setYourMobileNo{347-263-0441}
+\setYourEmailAddr{pwharned@gmail.com}
+\setYourWebAddr{pwharned.github.io/Resume/}
+% ── Header ────────────────────────────────────────────────────────────────────
+\vspace{-0.5em}
+\showHeader
+\vspace{-0.5em}
+% ── Personal statement ────────────────────────────────────────────────────────
+\personalStatement{Senior AI Engineer with 7+ years building production agentic
+systems, evaluation infrastructure, and composable AI pipelines for enterprise
+clients. Experience designing type-safe agent frameworks,
+plugin-based tool providers, and  LLM evaluation pipelines.}
+\vspace{0.3em}
+\nopagebreak
+% ── Two-column body ───────────────────────────────────────────────────────────
+\columnratio{0.28}
+\setlength{\columnsep}{1.5em}
+\begin{paracol}{2}
+\RaggedRight
+%% ════════════════════════════════════════════════════════════════════════
+%%  LEFT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\compactHeading{Technical Skills}
+\skillset{Agentic AI \& LLMs}{%
+    watsonx.ai, watsonx Orchestrate, MCP, ReAct,
+    Tool-calling, Planner-Executor, A2A, RAG}
+\skillset{Agent Evaluation}{%
+    LLM-as-Judge, OpenTelemetry, BLEU/ROUGE,
+    Eval-as-CI, Regression Detection, Prompt Versioning}
+\skillset{Languages}{Python, Scala, Go, Java, C/C++, SQL}
+\skillset{Infrastructure \& IaC}{%
+    Terraform, Ansible, Kubernetes, OpenShift,
+    IBM Cloud, Docker}
+\skillset{Big Data \& Platforms}{%
+    Spark, Db2 MPP, Elasticsearch, PostgreSQL, LanceDB}
+\skillset{ML Infrastructure}{%
+    Kubeflow, Model Serving, CI/CD, Prometheus/Grafana}
+\skillset{Production Systems}{%
+    REST/gRPC APIs, Microservices, OpenPages}
+\skillset{Core ML/DS}{%
+    Python, PyTorch, Spark, Statistical Modeling}
+% ── Education ─────────────────────────────────────────────────────────────────
+\compactHeading{Education}
+\educationEntry{2019}{Dual Masters}{%
+    Applied Statistics \& Econometrics, UT Austin}
+\educationEntry{2015}{BA, Classical Languages}{%
+    Hunter College, CUNY}
+% ── Languages ─────────────────────────────────────────────────────────────────
+\compactHeading{Languages}
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item English (Native)
+    \item Japanese (N2)
+    \item Arabic (Professional)
+\end{itemize}
+%% ════════════════════════════════════════════════════════════════════════
+%%  RIGHT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\switchcolumn
+\RaggedRight
+\compactHeading{Professional Experience}
+% ── Role 1 ───────────────────────────────────────────────────────────────────
+\roleStart{2021 -- Present}
+    {Senior AI Engineer \& Technical Lead}
+    {IBM Expert Labs}
+    [Design and deliver production agentic systems, evaluation infrastructure,
+     and composable AI pipelines for enterprise clients across HR, finance,
+     procurement, and operations.]
+\textbf{Hermeneus --- Agentic Workflow Engine}
+\begin{roledetails}
+    \item Designed and built Hermeneus, a type-safe agentic framework in Scala
+        implementing a DSL-driven execution graph for precise, deterministic
+        control over agent behavior. The DSL approach separates the agent graph
+        definition from execution logic, enabling non-engineers to define and
+        extend workflows without modifying core code---a deliberate
+        architectural choice over framework-as-code approaches like LangChain
+        where the graph is tightly coupled to Python.
+    \item Built on Scala's concurrency model to support parallel execution of
+        agent subgraphs at scale. The execution model supports stateful context
+        management across steps, with extensible node types including safe
+        memory slots for user input that bypass LLM context---preventing prompt
+        injection and reducing hallucination surface in sensitive workflow steps.
+    \item Federates tools from OpenAPI specifications and MCP servers into a
+        unified tooling layer, enabling agents to discover and invoke
+        capabilities across heterogeneous systems within a single execution
+        graph. Includes a managed Python runtime for ad-hoc data processing
+        within agent steps. Supports tool-calling with IBM Granite models and
+        is used in client demonstrations as a reference implementation for
+        controllable, explainable agent behavior.
+\end{roledetails}
+\textbf{AskHR --- Evaluation Infrastructure \& MCP Platform (Technical Lead)}
+\begin{roledetails}
+    \item Provide technical leadership for developing an enterprise HR agent built on
+        watsonx Orchestrate. Designed and built a custom agent evaluation
+        harness using Scala, Tempo and Grafana for combining deterministic test cases and LLM-as-judge scoring,
+        analyzing OpenTelemetry traces produced by the agent runtime to compute
+        behavioral quality scores, detect regressions between releases, and
+        enforce quality gates in CI/CD---implementing eval-as-CI before
+        shipping any agent change to staging.
+    \item Migrated a loosely organized set of Python tooling into a structured
+        MCP server, creating a clean plugin-based interface for tool
+        registration, secure session management, and capability discovery.
+        Wrote Terraform scripts for IBM Cloud deployment with IDP integration.
+        Introduced test-driven development practices tailored to agentic
+        systems---translating vague feature requests into user stories with
+        explicit exit criteria mapped to agent functions, dramatically reducing
+        manual UAT cycles.
+    \item Coached junior developers on systematic root cause analysis using
+        OpenTelemetry and logging data rather than trial-and-error prompt
+        changes---establishing a repeatable debugging methodology for agent
+        behavior in production.
+\end{roledetails}
+\textbf{Multi-Agent Procurement Platform (Dun \& Bradstreet)}
+\begin{roledetails}
+    \item Designed and built backend for a dual-agent procurement system on
+        watsonx Orchestrate integrating Dun \& Bradstreet data with enterprise
+        ERP and EPM systems. Implemented A2A routing logic allowing the
+        orchestrating agent to delegate to specialized subagents based on
+        intent classification, query type, and confidence scoring.
+    \item Built a supplier discovery agent combining Elasticsearch and semantic
+        vector search for NAICS/UNSPSC classification with real-time
+        precision/recall monitoring and response grounding validation. Developed
+        a second structured-data agent enabling natural language querying of an
+        EPM data warehouse---translating user intent into parameterized database
+        queries with fallback handling for out-of-scope requests.
+    \item Implemented full production observability using Prometheus and Db2,
+        tracking agent behavior, query routing decisions, and anomaly detection
+        across both agents in real time.
+\end{roledetails}
+\textbf{Agentic Workflow Automation --- Financial Rating Agency (Current)}
+\begin{roledetails}
+    \item Currently designing and building an agentic system that drives
+        multi-step approval workflows in IBM OpenPages, translating natural
+        language instructions into structured workflow state transitions with
+        human-in-the-loop approval gates at defined checkpoints.
+    \item Working across the full stack---agent intent analysis, workflow
+        routing, OpenPages API integration, and output validation---ensuring
+        generated workflow actions are auditable and reversible in a regulated
+        financial environment.
+\end{roledetails}
+\textbf{watsonx.ai Enterprise Model Serving \& Artifact Generation}
+\begin{roledetails}
+    \item Architected a watsonx.ai-based Model-as-a-Service platform on
+        OpenShift managing production inference for LLMs, embedding models, and
+        rerankers. Led GPU resource strategy across 8 H200 GPUs using Nvidia
+        GPU Operator and MIG instances with custom scheduling logic for
+        concurrent workloads.
+    \item Built a full-stack agentic application in Go and PostgreSQL for the
+        Expert Labs internal assets library, enabling structured tracking and
+        discovery of technical assets across the organization. Separately
+        developed an agentic prototype that generates architecture diagrams in
+        PlantUML as structured output artifacts---an early implementation of
+        infrastructure-as-artifact generation from natural language inputs.
+    \item Built Grafana dashboards with PromQL queries tracking model accuracy,
+        token consumption, and system performance. Deployed cloud paks to IBM
+        Power and Cloud environments using Ansible-based operators and
+        Terraform, with prior hands-on Ansible experience from OpenShift 3.11
+        bare-metal deployments.
+\end{roledetails}
+\textbf{Samsung Enterprise AI Adoption}
+\begin{roledetails}
+    \item Embedded with Samsung on a joint IBM Expert Labs engagement to
+        evaluate and deploy watsonx.ai across business units including
+        marketing content generation, HR, and operations. Supported
+        on-premises model installation, fine-tuning, and RAG-based
+        conversational deployment on Watson Assistant.
+    \item Built backend integrations computing BLEU, ROUGE, and custom quality
+        metrics for live hallucination monitoring---establishing a repeatable
+        evaluation framework from early prototyping through production.
+        Demonstrated IBM OpenPages governance framework for enterprise AI
+        risk management.
+\end{roledetails}
+% ── Role 2 ───────────────────────────────────────────────────────────────────
+\roleStart{2019 -- 2020}
+    {ML Engineer}
+    {IBM Cloud Pak Acceleration Team}
+    [Developed containerized ML applications, MLOps pipelines, and production
+     deployment systems on Kubernetes.]
+\begin{roledetails}
+    \item Built MLOps pipeline using Kubeflow on OpenShift for model training,
+        deployment, and serving. Designed A/B testing framework for evaluating
+        model performance in production. Developed production microservices in
+        Scala for ML model serving with REST/gRPC APIs, authentication, and
+        rate limiting.
+    \item Architected data integration pipelines connecting a federated Db2
+        warehouse with external sources for real-time feature engineering
+        supporting production ML models.
+\end{roledetails}
+% ── Role 3 ───────────────────────────────────────────────────────────────────
+\roleStart{2018 -- 2019}
+    {Data Specialist}
+    {Princeton University}
+    [Built data quality pipelines and statistical analysis systems for
+     academic research.]
+\begin{roledetails}
+    \item Developed automated ETL and validation pipelines in Python/R for
+        large-scale survey data. Implemented statistical methods for anomaly
+        detection and hypothesis testing.
+    \item Produced reproducible analysis workflows supporting peer-reviewed
+        publications.
+\end{roledetails}
+\end{paracol}
+\end{document}
+

@@ -1,0 +1,71 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Epictetus(1926)]{epictetus_discourses1926}
+Epictetus.
+\newblock \emph{The Discourses as Reported by Arrian, the Manual, and Fragments}, volume~2.
+\newblock Heinemann, London, 1926.
+\newblock Greek and English on opposite pages. Bibliography in vol.~1, pp.~xxxii--xxxvii. Includes indexes.
+
+\bibitem[Herchenroeder(2008)]{Herchenroeder}
+L.~Herchenroeder.
+\newblock Plutarch's gryllus and the so-called grylloi.
+\newblock 129:\penalty0 347--379, 09 2008.
+
+\bibitem[Horky(2017)]{horky}
+Phillip Horky.
+\newblock The spectrum of animal rationality in plutarch.
+\newblock \emph{Apeiron}, 50\penalty0 (1):\penalty0 103--133, 01 2017.
+\newblock \doi{10.1515/apeiron-2016-0045}.
+
+\bibitem[Humar(2023)]{humar}
+Marcel Humar.
+\newblock Mit tieren reden, über tiere nachdenken - plutarchs gryllus als Übergangslektüre.
+\newblock 21:\penalty0 30--56, 06 2023.
+
+\bibitem[Konstan(2010)]{konstant2010}
+David Konstan.
+\newblock A pig convicts itself of unreason: The implicit argument of plutarch's gryllus.
+\newblock \emph{Hyperboreus}, 16:\penalty0 371--385, 01 2010.
+
+\bibitem[Konstan(2012)]{konstant2012}
+David Konstan.
+\newblock Epicurean happiness: A pig's life?
+\newblock \emph{Journal of Ancient Philosophy}, 6, 06 2012.
+\newblock \doi{10.11606/issn.1981-9471.v6i1p1-22}.
+
+\bibitem[Newmyer(2005)]{newmyer2005}
+Stephen Newmyer.
+\newblock \emph{Animals, Rights and Reason in Plutarch and Modern Ethics}.
+\newblock Routledge, 1 edition, 2005.
+\newblock ISBN 0415240476; 9780415240475; 0415240468; 9780415240468.
+\newblock URL \url{libgen.li/file.php?md5=5816ecfefffec9766666f9a0e55213bc}.
+
+\bibitem[Newmyer(1999)]{newmyer1999}
+Stephen~T. Newmyer.
+\newblock Speaking of beasts: The stoics and plutarch on animal reason and the modern case against animals.
+\newblock \emph{Quaderni Urbinati di Cultura Classica}, 63\penalty0 (3):\penalty0 99--110, 1999.
+\newblock ISSN 00334987.
+\newblock URL \url{http://www.jstor.org/stable/20546612}.
+
+\bibitem[Plato(1966)]{Bury1966}
+Plato.
+\newblock \emph{Plato, with an English Translation: Timaeus; Critias; Cleitophon; Menexenus; Epistles}, volume 234 of \emph{Loeb Classical Library}.
+\newblock W. Heinemann / Harvard University Press, London; Cambridge, MA, 1966.
+
+\bibitem[Plutarch and Hubert(1957)]{teubner1957}
+Plutarch and C.~Hubert.
+\newblock \emph{Moralia, Vol. 5, Fasc. 1}.
+\newblock Teubner, Leipzig, 1957.
+
+\bibitem[Porphyry and Friends(2023)]{pigsequal}
+Porphyry and Friends.
+\newblock \emph{Pigs Is Equal (Plutarch, Gryllus, from the Moralia [985d–992e], Abridged)}, pages 115--158.
+\newblock Princeton University Press, 2023.
+\newblock URL \url{http://www.jstor.org/stable/jj.2089633.15}.
+
+\end{thebibliography}

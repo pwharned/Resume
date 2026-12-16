@@ -1,0 +1,203 @@
+\documentclass[a4paper]{Resume}
+\usepackage[x11names]{xcolor}
+\color{black}
+\begin{document}
+% ── Document-level settings ───────────────────────────────────────────────────
+\setPageColour{white}
+\setHeaderAlignment{left}
+\setHeadingColours{SlateGray3}
+\setContactLocation{opposite}
+\setSectionAlignment{left}
+% ── Personal details ──────────────────────────────────────────────────────────
+\setYourName{Patrick Harned}
+\setYourJobTitle{Senior ML Engineer / Data Science Engineer}
+\setYourMobileNo{347-263-0441}
+\setYourEmailAddr{pwharned@gmail.com}
+\setYourWebAddr{pwharned.github.io/Resume/}
+% ── Header ────────────────────────────────────────────────────────────────────
+\vspace{-0.5em}
+\showHeader
+\vspace{-0.5em}
+% ── Personal statement ────────────────────────────────────────────────────────
+\personalStatement{Senior ML Engineer with 7+ years building and deploying
+production machine learning systems for enterprise clients.
+Deep experience across the full model lifecycle---from problem framing and
+feature engineering through training, evaluation, fairness monitoring, and drift
+detection in production. Hands-on with large-scale data platforms including
+Spark, Hadoop, Databricks, and BigQuery. Japanese N2 with graduate research
+experience collaborating with Japanese institutions.}
+\vspace{0.3em}
+\nopagebreak
+% ── Two-column body ───────────────────────────────────────────────────────────
+\columnratio{0.28}
+\setlength{\columnsep}{1.5em}
+\begin{paracol}{2}
+\RaggedRight
+%% ════════════════════════════════════════════════════════════════════════
+%%  LEFT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\compactHeading{Technical Skills}
+\skillset{Core ML/DS}{%
+    Python, SQL, PyTorch, Scikit-learn, Deep Learning,
+    Statistical Modeling}
+\skillset{Big Data Platforms}{%
+    Spark, Hadoop, Hive, HDFS, HBase, Databricks,
+    BigQuery, Kafka}
+\skillset{Cloud \& Infrastructure}{%
+    AWS (SageMaker, S3), IBM Cloud, Kubernetes,
+    OpenShift, Docker}
+\skillset{Data Platforms}{%
+    Db2 MPP, PostgreSQL, Elasticsearch, LanceDB}
+\skillset{ML Systems}{%
+    Model Serving, A/B Testing, Drift Detection,
+    Fairness Monitoring, CI/CD, Kubeflow}
+\skillset{Production Systems}{%
+    REST/gRPC APIs, Microservices, Prometheus/Grafana}
+\skillset{Languages}{%
+    Python, Scala, Java, C/C++, SQL, Go}
+% ── Education ─────────────────────────────────────────────────────────────────
+\compactHeading{Education}
+\educationEntry{2019}{Dual Masters}{%
+    Applied Statistics \& Econometrics, UT Austin}
+\educationEntry{2015}{BA, Classical Languages}{%
+    Hunter College, CUNY}
+% ── Languages ─────────────────────────────────────────────────────────────────
+\compactHeading{Languages}
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item English (Native)
+    \item Japanese (JLPT N2)
+    \item Arabic (Professional)
+\end{itemize}
+\vspace{0.5em}
+\noindent Graduate research collaboration with Higashi Hiroshima University
+on land use optimization.
+%% ════════════════════════════════════════════════════════════════════════
+%%  RIGHT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\switchcolumn
+\RaggedRight
+\compactHeading{Professional Experience}
+% ── Role 1 ───────────────────────────────────────────────────────────────────
+\roleStart{2021 -- Present}
+    {Senior ML Engineer \& Data Scientist}
+    {IBM Expert Labs}
+    [Own end-to-end design, implementation, and production maintenance of
+     machine learning systems for enterprise financial services, retail, and
+     technology clients.]
+\textbf{Fraud Detection --- Financial Services Clients}
+\begin{roledetails}
+    \item Led end-to-end ML development for fraud detection systems across
+        multiple regional banking clients, building deep learning classifiers
+        trained on several million rows of labeled historical loan application
+        data to identify fraudulent submissions. Owned full lifecycle from
+        problem framing and feature engineering through model training,
+        evaluation, and deployment.
+    \item Deployed and managed model training pipelines on Databricks and
+        Hadoop-based data lake environments (Hive, HDFS, HBase), processing
+        large volumes of transactional and application data across distributed
+        infrastructure. Worked with AWS SageMaker and S3 for model deployment
+        and artifact management on cloud-hosted client environments.
+    \item Implemented production model fairness monitoring by federating
+        demographic data from BigQuery into Db2 warehouse alongside
+        transactional model output data, measuring the degree to which model
+        predictions were influenced by protected attributes such as race and
+        income. Built Kafka pipelines to stream joined fairness metrics from
+        the analytics engine to downstream monitoring systems, enabling
+        continuous compliance reporting for regulated banking environments.
+\end{roledetails}
+\textbf{Recommendation \& Search Systems --- Procurement Platform}
+\begin{roledetails}
+    \item Designed and built a recommendation system for an AI procurement
+        platform integrating Dun \& Bradstreet supplier data with enterprise
+        ERP systems. Built semantic search over NAICS and UNSPSC classification
+        codes using embedding models and Elasticsearch, enabling intelligent
+        supplier discovery and matching from natural language procurement
+        requests.
+    \item Implemented real-time precision/recall monitoring and response
+        grounding validation to track recommendation quality in production.
+        Integrated D\&B enrichment data to improve supplier ranking and
+        relevance scoring, combining structured and unstructured signals within
+        a unified retrieval pipeline.
+\end{roledetails}
+\textbf{Model Drift Detection \& Production Monitoring}
+\begin{roledetails}
+    \item Built a continuous model monitoring framework deployed across
+        multiple banking clients to track model drift from training data
+        distributions in production. Combined statistical drift tests with
+        demographic fairness metrics to provide a unified view of model health
+        and regulatory compliance over time.
+    \item Designed observability layer using Prometheus and Db2 for real-time
+        tracking of model performance, prediction distributions, and data
+        quality signals. Created automated alerting pipelines triggering
+        re-evaluation workflows when drift thresholds were exceeded, reducing
+        time from drift detection to remediation.
+\end{roledetails}
+\textbf{ML Evaluation Platform \& Data Science Infrastructure}
+\begin{roledetails}
+    \item Built an enterprise ML evaluation platform in Scala enabling
+        standardized model testing, bias detection, and performance
+        benchmarking across 10+ production ML projects. Implemented automated
+        pipelines for data quality monitoring and pre-deployment validation,
+        reducing manual evaluation effort and standardizing release criteria
+        across client engagements.
+    \item Developed in-database analytics functions in C++ for Db2 MPP
+        clusters processing multi-terabyte datasets, optimizing OLAP query
+        performance for feature engineering and model scoring workloads.
+        Architected data integration pipelines connecting federated Db2
+        warehouses with external sources including MySQL, Hive, and BigQuery
+        for real-time feature engineering.
+\end{roledetails}
+\textbf{Samsung Enterprise AI Platform}
+\begin{roledetails}
+    \item Evaluate and deploy
+        AI systems across business units at telecommunications provider including marketing content generation
+        and HR. Built backend integrations computing BLEU, ROUGE, and custom
+        quality metrics for live output monitoring---establishing a repeatable
+        model evaluation framework from early prototyping through production
+        deployment.
+\end{roledetails}
+% ── Role 2 ───────────────────────────────────────────────────────────────────
+\roleStart{2019 -- 2020}
+    {ML Engineer}
+    {IBM Cloud Pak Acceleration Team}
+    [Developed containerized ML applications, MLOps pipelines, and production
+     deployment systems on Kubernetes.]
+\begin{roledetails}
+    \item Built MLOps pipeline using Kubeflow on OpenShift for end-to-end
+        model training, deployment, and serving. Designed and conducted an A/B
+        testing framework for evaluating model performance in production,
+        measuring lift against baseline models across live traffic splits.
+    \item Developed production microservices in Scala for ML model serving
+        with REST/gRPC APIs, authentication, and rate limiting. Architected
+        data integration pipelines connecting a federated Db2 warehouse with
+        external sources for real-time feature engineering supporting
+        production models.
+\end{roledetails}
+% ── Role 3 ───────────────────────────────────────────────────────────────────
+\roleStart{2018 -- 2019}
+    {Data Specialist}
+    {Princeton University}
+    [Built data quality pipelines and statistical analysis systems for
+     academic research.]
+\begin{roledetails}
+    \item Developed automated ETL and validation pipelines in Python and R
+        for large-scale survey datasets. Implemented statistical methods for
+        anomaly detection, consistency checking, and hypothesis testing.
+    \item Produced reproducible analysis workflows supporting peer-reviewed
+        publications.
+\end{roledetails}
+% ── Research ──────────────────────────────────────────────────────────────────
+\compactHeading{Research}
+\roleStart{2017 -- 2019}
+    {Graduate Research Collaborator}
+    {Higashi Hiroshima University / UT Austin}
+\begin{roledetails}
+    \item Conducted joint research with Higashi Hiroshima University applying
+        optimization models and historical land use data to inform rural land
+        use policy. Applied econometric methods and spatial optimization
+        techniques to derive policy recommendations published in a research
+        report.
+\end{roledetails}
+\end{paracol}
+\end{document}
+

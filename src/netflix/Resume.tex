@@ -1,0 +1,194 @@
+\documentclass[a4paper]{Resume}
+\usepackage[x11names]{xcolor}
+\color{black}
+\begin{document}
+% ── Document-level settings ───────────────────────────────────────────────────
+\setPageColour{white}
+\setHeaderAlignment{left}
+\setHeadingColours{SlateGray3}
+\setContactLocation{opposite}
+\setSectionAlignment{left}
+% ── Personal details ──────────────────────────────────────────────────────────
+\setYourName{Patrick Harned}
+\setYourJobTitle{Senior Data Engineer}
+\setYourMobileNo{347-263-0441}
+\setYourEmailAddr{pwharned@gmail.com}
+\setYourWebAddr{pwharned.github.io/Resume/}
+% ── Header ────────────────────────────────────────────────────────────────────
+\vspace{-0.5em}
+\showHeader
+\vspace{-0.5em}
+% ── Personal statement ────────────────────────────────────────────────────────
+\personalStatement{Senior Data Engineer with 7+ years designing and building
+distributed data systems, federated warehouses, and real-time streaming
+pipelines at enterprise scale. Deep expertise in Scala, Spark, Kafka, Trino/Presto, Db2.}
+\vspace{0.3em}
+\nopagebreak
+% ── Two-column body ───────────────────────────────────────────────────────────
+\columnratio{0.28}
+\setlength{\columnsep}{1.5em}
+\begin{paracol}{2}
+\RaggedRight
+%% ════════════════════════════════════════════════════════════════════════
+%%  LEFT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\compactHeading{Technical Skills}
+\skillset{Data Processing}{%
+    Spark, Kafka, FS2, Hadoop, Hive, HDFS, HBase}
+\skillset{Query \& Federation}{%
+    Trino, Presto, Db2 MPP, BigQuery, Elasticsearch}
+\skillset{Table Formats \& Modeling}{%
+    Apache Iceberg, Star Schema, Dimensional Modeling,
+    PlantUML}
+\skillset{Cloud \& Infrastructure}{%
+    AWS (SageMaker, S3), IBM Cloud, Kubernetes,
+    OpenShift, Terraform, Ansible}
+\skillset{Data Platforms}{%
+    Databricks, PostgreSQL, LanceDB}
+\skillset{Observability}{%
+    Prometheus, Grafana, OpenTelemetry, PromQL}
+\skillset{Languages}{%
+    Scala, Scala 3, Python, Java, C/C++, Go, SQL}
+\skillset{Production Systems}{%
+    REST/gRPC APIs, Microservices, CI/CD, WebSockets}
+% ── Education ─────────────────────────────────────────────────────────────────
+\compactHeading{Education}
+\educationEntry{2019}{Dual Masters}{%
+    Applied Statistics \& Econometrics, UT Austin}
+\educationEntry{2015}{BA, Classical Languages}{%
+    Hunter College, CUNY}
+% ── Languages ─────────────────────────────────────────────────────────────────
+\compactHeading{Languages}
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item English (Native)
+    \item Japanese (JLPT N2)
+    \item Arabic (Professional)
+\end{itemize}
+%% ════════════════════════════════════════════════════════════════════════
+%%  RIGHT COLUMN
+%% ════════════════════════════════════════════════════════════════════════
+\switchcolumn
+\RaggedRight
+\compactHeading{Professional Experience}
+% ── Role 1 ───────────────────────────────────────────────────────────────────
+\roleStart{2021 -- Present}
+    {Senior Data Engineer \& ML Systems Architect}
+    {IBM Expert Labs}
+    [Design and build distributed data systems, federated warehouses, and
+     streaming pipelines for enterprise clients across retail, financial
+     services, rail infrastructure, and technology.]
+\textbf{Federated ML Monitoring Warehouse --- Large-Scale Retail}
+\begin{roledetails}
+    \item Designed and built a federated data warehouse for enterprise-scale
+        ML monitoring at a major retailer, combining ML transactional data from
+        BigQuery with PII demographic data stored in Trino to support real-time
+        model fairness analysis and regulatory compliance reporting across
+        business and governance teams. The system processes upwards of 50
+        million records daily.
+    \item Extended the Trino JDBC driver to complete catalog metadata
+        introspection---implementing methods for retrieving column statistics,
+        schema information, and index metadata from Trino catalogs---enabling
+        Db2 Warehouse to optimize federated query execution across the
+        Trino/BigQuery boundary. Chose data virtualization and federation over
+        ETL pipeline development as the integration strategy, reducing
+        implementation time significantly while enabling real-time cross-source
+        analytics without data duplication.
+    \item Designed the underlying star schema dimensional model to support both
+        ML monitoring and LOB analytics workloads, documenting the full schema
+        in PlantUML for use by internal engineering and governance teams.
+        Adopted Apache Iceberg as the table format to handle ongoing ML feature
+        schema evolution---supporting schema changes as teams added or removed
+        model features without breaking downstream consumers.
+    \item Built Kafka pipelines to stream fairness metric outputs from the
+        analytics engine to downstream BI tools and alerting systems, enabling
+        continuous compliance monitoring. Output was consumed by both automated
+        alerting infrastructure and business intelligence platforms serving LOB
+        and governance stakeholders.
+\end{roledetails}
+\textbf{Functional Stream Processing Infrastructure}
+\begin{roledetails}
+    \item Built a production agentic evaluation harness in Scala using FS2
+        streams for backpressure-controlled, concurrent collection of telemetry
+        data from multiple APIs asynchronously. The streaming layer batches,
+        groups, and coordinates concurrent load testing workloads while
+        maintaining throughput stability under variable API response conditions.
+    \item Designed a Scala 3 full-stack reactive web framework using FS2 and
+        Laminar (ScalaJS) for frontend/backend communication over a shared
+        domain model via WebSockets---enabling type-safe, bidirectional
+        streaming between client and server without serialization boundary
+        mismatches. Built internal tooling on this framework including a
+        frontend for the evaluation harness.
+\end{roledetails}
+\textbf{Rail Network Data Modeling --- Bane NOR}
+\begin{roledetails}
+    \item Designed the data model for representing a national rail network as
+        a connected graph of physical and operational assets within IBM Maximo
+        Asset Management for state-owned rail
+        infrastructure authority. Modeled track segments, junctions,
+        maintenance zones, and asset relationships to support large-scale
+        infrastructure maintenance planning and compliance tracking.
+    \item Worked closely with domain experts to translate complex physical
+        network topology into a structured, queryable asset model capable of
+        supporting maintenance workflows, inspection scheduling, and regulatory
+        reporting across the rail network.
+\end{roledetails}
+\textbf{Data Integration \& ML Feature Engineering Pipelines}
+\begin{roledetails}
+    \item Architected federated data integration pipelines connecting Db2 MPP
+        warehouses with external sources including Hive, MySQL, and BigQuery
+        for real-time feature engineering supporting production ML models.
+        Developed in-database analytics functions in C++ for Db2 MPP clusters
+        to optimize OLAP query performance and large-scale feature computation
+        workloads.
+    \item Built microservices in Scala for ML model serving and data access
+        with REST/gRPC APIs, rate limiting, and authentication. Deployed
+        production data workloads on Hadoop-based environments (HDFS, HBase,
+        Hive) and Databricks across multiple financial services and enterprise
+        clients.
+\end{roledetails}
+\textbf{Model Drift \& Fairness Monitoring Systems}
+\begin{roledetails}
+    \item Built continuous model monitoring systems across multiple banking
+        clients tracking model drift from training data distributions and
+        measuring prediction fairness against demographic attributes in
+        production. Designed observability layers using Prometheus and Grafana
+        tracking model performance, prediction distributions, and data quality
+        signals with automated alerting on drift threshold violations.
+    \item Implemented BLEU, ROUGE, and custom quality metrics for live output
+        monitoring at Samsung, establishing repeatable evaluation frameworks
+        from prototyping through production. Built an enterprise ML evaluation
+        platform in Scala enabling standardized testing, bias detection, and
+        performance benchmarking across 10+ production projects.
+\end{roledetails}
+% ── Role 2 ───────────────────────────────────────────────────────────────────
+\roleStart{2019 -- 2020}
+    {ML Engineer}
+    {IBM Cloud Pak Acceleration Team}
+    [Developed containerized ML applications, MLOps pipelines, and production
+     data systems on Kubernetes.]
+\begin{roledetails}
+    \item Built MLOps pipeline using Kubeflow on OpenShift for end-to-end
+        model training, deployment, and serving. Designed A/B testing framework
+        for evaluating model performance across live traffic splits. Developed
+        production microservices in Scala for model serving with REST/gRPC
+        APIs, authentication, and rate limiting.
+    \item Architected data integration pipelines connecting a federated Db2
+        warehouse with external sources for real-time feature engineering.
+        Deployed containerized applications on Kubernetes handling production
+        inference and data workloads.
+\end{roledetails}
+% ── Role 3 ───────────────────────────────────────────────────────────────────
+\roleStart{2018 -- 2019}
+    {Data Specialist}
+    {Princeton University}
+    [Built data quality pipelines and statistical analysis systems for
+     academic research.]
+\begin{roledetails}
+    \item Developed automated ETL and validation pipelines in Python and R
+        for large-scale survey datasets. Implemented statistical methods for
+        anomaly detection, consistency checking, and hypothesis testing.
+    \item Produced reproducible analysis workflows supporting peer-reviewed
+        publications.
+\end{roledetails}
+\end{paracol}
+\end{document}
